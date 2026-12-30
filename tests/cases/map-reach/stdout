@@ -1,8 +1,8 @@
-## On the reader of ContextExtension.serializer.parse.lambda1(SigmaByteReader, int)  data/shared/src/main/scala/sigma/interpreter/ContextExtension.scala:58: 85 methods
+## On the reader of ContextExtension.serializer.parse.lambda1(SigmaByteReader, int)  data/shared/src/main/scala/sigma/interpreter/ContextExtension.scala:58: 88 methods
 
 - AvlTreeData.serializer.parse(CoreByteReader)  core/shared/src/main/scala/sigma/data/AvlTreeData.scala:82
 - AvlTreeData.serializer.parse.lambda1(CoreByteReader)  core/shared/src/main/scala/sigma/data/AvlTreeData.scala:85
-- SigmaBoolean.serializer.parse(CoreByteReader)  core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:72  [state: level read; level write]
+- SigmaBoolean.serializer.parse(CoreByteReader)  core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:112  [state: level read; level write]
 - CoreByteReader.getOption(Function0)  core/shared/src/main/scala/sigma/serialization/CoreByteReader.scala:106
 - CoreByteReader.getType()  core/shared/src/main/scala/sigma/serialization/CoreByteReader.scala:123
 - CoreDataSerializer.deserialize(SType, CoreByteReader)  core/shared/src/main/scala/sigma/serialization/CoreDataSerializer.scala:100  [state: VersionContext current; VersionContext isV3OrLaterErgoTreeVersion; level read; level write]
@@ -19,7 +19,7 @@
 - TypeSerializer.deserialize.lambda2(TypeSerializer, CoreByteReader, int, int)  core/shared/src/main/scala/sigma/serialization/TypeSerializer.scala:224
 - TypeSerializer.getArgType(CoreByteReader, int, int)  core/shared/src/main/scala/sigma/serialization/TypeSerializer.scala:244
 - ErgoBox.sigmaSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoBox.scala:215  [state: position (seek) write]
-- ErgoBoxCandidate.serializer.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoBoxCandidate.scala:242
+- ErgoBoxCandidate.serializer.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoBoxCandidate.scala:248
 - ErgoBoxCandidate.serializer.parseBodyWithIndexedDigests(Coll[], SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoBoxCandidate.scala:191  [state: positionLimit read; positionLimit write]
 - AutolykosSolution.sigmaSerializerV1.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoHeader.scala:73
 - AutolykosSolution.sigmaSerializerV2.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoHeader.scala:90
@@ -39,11 +39,14 @@
 - CreateAvlTreeSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/CreateAvlTreeSerializer.scala:32
 - CreateProveDlogSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/CreateProveDlogSerializer.scala:23
 - DataSerializer.deserialize(SType, CoreByteReader)  data/shared/src/main/scala/sigma/serialization/DataSerializer.scala:32  [state: VersionContext current; VersionContext isV3OrLaterErgoTreeVersion; level read; level write]
-- ErgoTreeSerializer.deserializeConstants(byte, SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:247
+- ErgoTreeSerializer.deserializeConstants(byte, SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:260
 - ErgoTreeSerializer.deserializeErgoTree(SigmaByteReader, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:138
 - ErgoTreeSerializer.deserializeErgoTree(SigmaByteReader, int, boolean)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:142  [state: VersionContext activatedVersion; VersionContext current; VersionContext withVersions; position (seek) write; positionLimit read; positionLimit write]
-- ErgoTreeSerializer.deserializeErgoTree.lambda1(ErgoTreeSerializer, byte, SigmaByteReader, boolean, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:155  [state: constantStore create; constantStore read; constantStore write; position (seek) write; wasDeserialize read; wasDeserialize write; wasUsingBlockchainContext read; wasUsingBlockchainContext write]
-- ErgoTreeSerializer.deserializeHeaderAndSize(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:218
+- ErgoTreeSerializer.deserializeErgoTree.lambda2(SigmaByteReader, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:156  [state: positionLimit read; positionLimit write]
+- ErgoTreeSerializer.deserializeErgoTree.lambda3(ErgoTreeSerializer, byte, SigmaByteReader, boolean, Option, int, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:166  [state: constantStore create; constantStore read; constantStore write; position (seek) write; wasDeserialize read; wasDeserialize write; wasUsingBlockchainContext read; wasUsingBlockchainContext write]
+- ErgoTreeSerializer.deserializeErgoTree.lambda4(SigmaByteReader, int, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:188
+- ErgoTreeSerializer.deserializeErgoTree.lambda5(SigmaByteReader, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:215
+- ErgoTreeSerializer.deserializeHeaderAndSize(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:243
 - FuncValueSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/FuncValueSerializer.scala:30  [state: valDefTypeStore read; valDefTypeStore update]
 - GetVarSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/GetVarSerializer.scala:18
 - LogicalNotSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/LogicalNotSerializer.scala:18
@@ -86,11 +89,11 @@
 - QuadrupleSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/trees/QuadrupleSerializer.scala:24
 - Relation2Serializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/trees/Relation2Serializer.scala:41
 
-## On the reader of ContextExtension.serializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/interpreter/ContextExtension.scala:53: 86 methods
+## On the reader of ContextExtension.serializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/interpreter/ContextExtension.scala:53: 89 methods
 
 - AvlTreeData.serializer.parse(CoreByteReader)  core/shared/src/main/scala/sigma/data/AvlTreeData.scala:82
 - AvlTreeData.serializer.parse.lambda1(CoreByteReader)  core/shared/src/main/scala/sigma/data/AvlTreeData.scala:85
-- SigmaBoolean.serializer.parse(CoreByteReader)  core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:72  [state: level read; level write]
+- SigmaBoolean.serializer.parse(CoreByteReader)  core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:112  [state: level read; level write]
 - CoreByteReader.getOption(Function0)  core/shared/src/main/scala/sigma/serialization/CoreByteReader.scala:106
 - CoreByteReader.getType()  core/shared/src/main/scala/sigma/serialization/CoreByteReader.scala:123
 - CoreDataSerializer.deserialize(SType, CoreByteReader)  core/shared/src/main/scala/sigma/serialization/CoreDataSerializer.scala:100  [state: VersionContext current; VersionContext isV3OrLaterErgoTreeVersion; level read; level write]
@@ -107,7 +110,7 @@
 - TypeSerializer.deserialize.lambda2(TypeSerializer, CoreByteReader, int, int)  core/shared/src/main/scala/sigma/serialization/TypeSerializer.scala:224
 - TypeSerializer.getArgType(CoreByteReader, int, int)  core/shared/src/main/scala/sigma/serialization/TypeSerializer.scala:244
 - ErgoBox.sigmaSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoBox.scala:215  [state: position (seek) write]
-- ErgoBoxCandidate.serializer.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoBoxCandidate.scala:242
+- ErgoBoxCandidate.serializer.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoBoxCandidate.scala:248
 - ErgoBoxCandidate.serializer.parseBodyWithIndexedDigests(Coll[], SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoBoxCandidate.scala:191  [state: positionLimit read; positionLimit write]
 - AutolykosSolution.sigmaSerializerV1.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoHeader.scala:73
 - AutolykosSolution.sigmaSerializerV2.parse(SigmaByteReader)  data/shared/src/main/scala/org/ergoplatform/ErgoHeader.scala:90
@@ -128,11 +131,14 @@
 - CreateAvlTreeSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/CreateAvlTreeSerializer.scala:32
 - CreateProveDlogSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/CreateProveDlogSerializer.scala:23
 - DataSerializer.deserialize(SType, CoreByteReader)  data/shared/src/main/scala/sigma/serialization/DataSerializer.scala:32  [state: VersionContext current; VersionContext isV3OrLaterErgoTreeVersion; level read; level write]
-- ErgoTreeSerializer.deserializeConstants(byte, SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:247
+- ErgoTreeSerializer.deserializeConstants(byte, SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:260
 - ErgoTreeSerializer.deserializeErgoTree(SigmaByteReader, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:138
 - ErgoTreeSerializer.deserializeErgoTree(SigmaByteReader, int, boolean)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:142  [state: VersionContext activatedVersion; VersionContext current; VersionContext withVersions; position (seek) write; positionLimit read; positionLimit write]
-- ErgoTreeSerializer.deserializeErgoTree.lambda1(ErgoTreeSerializer, byte, SigmaByteReader, boolean, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:155  [state: constantStore create; constantStore read; constantStore write; position (seek) write; wasDeserialize read; wasDeserialize write; wasUsingBlockchainContext read; wasUsingBlockchainContext write]
-- ErgoTreeSerializer.deserializeHeaderAndSize(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:218
+- ErgoTreeSerializer.deserializeErgoTree.lambda2(SigmaByteReader, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:156  [state: positionLimit read; positionLimit write]
+- ErgoTreeSerializer.deserializeErgoTree.lambda3(ErgoTreeSerializer, byte, SigmaByteReader, boolean, Option, int, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:166  [state: constantStore create; constantStore read; constantStore write; position (seek) write; wasDeserialize read; wasDeserialize write; wasUsingBlockchainContext read; wasUsingBlockchainContext write]
+- ErgoTreeSerializer.deserializeErgoTree.lambda4(SigmaByteReader, int, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:188
+- ErgoTreeSerializer.deserializeErgoTree.lambda5(SigmaByteReader, int)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:215
+- ErgoTreeSerializer.deserializeHeaderAndSize(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/ErgoTreeSerializer.scala:243
 - FuncValueSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/FuncValueSerializer.scala:30  [state: valDefTypeStore read; valDefTypeStore update]
 - GetVarSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/GetVarSerializer.scala:18
 - LogicalNotSerializer.parse(SigmaByteReader)  data/shared/src/main/scala/sigma/serialization/LogicalNotSerializer.scala:18

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # hexless-map-build [<source-checkout>] [<out-dir>]
 #   Extracts the reader-flow map from the sigma-state jar and resolves source paths
-#   against <source-checkout> (default /DATA/llm/reference/sigmastate-v6.0.7). The
+#   against <source-checkout> (default /DATA/llm/reference/sigmastate-v6.0.10). The
 #   result lands in <out-dir> (default <repo>/jvm/target/map) as methods.tsv,
 #   events.tsv and lines.tsv.
 #
@@ -12,7 +12,7 @@ root="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 jvm="$root/jvm"
 cpfile="$jvm/target/hexless-classpath.txt"
 
-src="${1:-/DATA/llm/reference/sigmastate-v6.0.7}"
+src="${1:-/DATA/llm/reference/sigmastate-v6.0.10}"
 out="${2:-$jvm/target/map}"
 
 if [ ! -f "$cpfile" ] || [ -n "$(find "$jvm/src" "$jvm/build.sbt" -newer "$cpfile" -print -quit)" ]; then

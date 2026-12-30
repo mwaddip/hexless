@@ -1,9 +1,9 @@
 core/shared/src/main/scala/sigma/data/AvlTreeData.scala:85 AvlTreeData.serializer.parse(CoreByteReader) -> AvlTreeData.serializer.parse.lambda1(CoreByteReader) [same]
-core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:78 SigmaBoolean.serializer.parse(CoreByteReader) -> ProveDlogSerializer.parse(CoreByteReader) [same]
-core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:79 SigmaBoolean.serializer.parse(CoreByteReader) -> ProveDHTupleSerializer.parse(CoreByteReader) [same]
-core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:84 SigmaBoolean.serializer.parse(CoreByteReader) -> SigmaBoolean.serializer.parse(CoreByteReader) [same]
-core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:91 SigmaBoolean.serializer.parse(CoreByteReader) -> SigmaBoolean.serializer.parse(CoreByteReader) [same]
-core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:99 SigmaBoolean.serializer.parse(CoreByteReader) -> SigmaBoolean.serializer.parse(CoreByteReader) [same]
+core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:118 SigmaBoolean.serializer.parse(CoreByteReader) -> ProveDlogSerializer.parse(CoreByteReader) [same]
+core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:119 SigmaBoolean.serializer.parse(CoreByteReader) -> ProveDHTupleSerializer.parse(CoreByteReader) [same]
+core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:124 SigmaBoolean.serializer.parse(CoreByteReader) -> SigmaBoolean.serializer.parse(CoreByteReader) [same]
+core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:131 SigmaBoolean.serializer.parse(CoreByteReader) -> SigmaBoolean.serializer.parse(CoreByteReader) [same]
+core/shared/src/main/scala/sigma/data/SigmaBoolean.scala:139 SigmaBoolean.serializer.parse(CoreByteReader) -> SigmaBoolean.serializer.parse(CoreByteReader) [same]
 core/shared/src/main/scala/sigma/serialization/CoreDataSerializer.scala:131 CoreDataSerializer.deserialize(SType, CoreByteReader) -> GroupElementSerializer.parse(CoreByteReader) [same]
 core/shared/src/main/scala/sigma/serialization/CoreDataSerializer.scala:133 CoreDataSerializer.deserialize(SType, CoreByteReader) -> SigmaBoolean.serializer.parse(CoreByteReader) [same]
 core/shared/src/main/scala/sigma/serialization/CoreDataSerializer.scala:135 CoreDataSerializer.deserialize(SType, CoreByteReader) -> AvlTreeData.serializer.parse(CoreByteReader) [same]
@@ -19,7 +19,7 @@ core/shared/src/main/scala/sigma/serialization/ProveDHTupleSerializer.scala:21 P
 core/shared/src/main/scala/sigma/serialization/ProveDlogSerializer.scala:13 ProveDlogSerializer.parse(CoreByteReader) -> GroupElementSerializer.parse(CoreByteReader) [same]
 data/shared/src/main/scala/org/ergoplatform/ErgoAddress.scala:314 ErgoAddressEncoder.fromBytes.lambda1(ErgoAddressEncoder, byte[], String) -> GroupElementSerializer.parse(CoreByteReader) [new: new]
 data/shared/src/main/scala/org/ergoplatform/ErgoBox.scala:216 ErgoBox.sigmaSerializer.parse(SigmaByteReader) -> ErgoBoxCandidate.serializer.parse(SigmaByteReader) [same]
-data/shared/src/main/scala/org/ergoplatform/ErgoBoxCandidate.scala:242 ErgoBoxCandidate.serializer.parse(SigmaByteReader) -> ErgoBoxCandidate.serializer.parseBodyWithIndexedDigests(Coll[], SigmaByteReader) [same]
+data/shared/src/main/scala/org/ergoplatform/ErgoBoxCandidate.scala:248 ErgoBoxCandidate.serializer.parse(SigmaByteReader) -> ErgoBoxCandidate.serializer.parseBodyWithIndexedDigests(Coll[], SigmaByteReader) [same]
 data/shared/src/main/scala/org/ergoplatform/ErgoHeader.scala:73 AutolykosSolution.sigmaSerializerV1.parse(SigmaByteReader) -> GroupElementSerializer.parse(CoreByteReader) [same]
 data/shared/src/main/scala/org/ergoplatform/ErgoHeader.scala:74 AutolykosSolution.sigmaSerializerV1.parse(SigmaByteReader) -> GroupElementSerializer.parse(CoreByteReader) [same]
 data/shared/src/main/scala/org/ergoplatform/ErgoHeader.scala:90 AutolykosSolution.sigmaSerializerV2.parse(SigmaByteReader) -> GroupElementSerializer.parse(CoreByteReader) [same]
@@ -35,71 +35,71 @@ data/shared/src/main/scala/sigma/interpreter/ContextExtension.scala:57 ContextEx
 data/shared/src/main/scala/sigma/interpreter/ProverResult.scala:45 ProverResult.serializer.parse(SigmaByteReader) -> ContextExtension.serializer.parse(SigmaByteReader) [same]
 data/shared/src/main/scala/sigma/serialization/DataSerializer.scala:36 DataSerializer.deserialize(SType, CoreByteReader) -> ErgoBox.sigmaSerializer.parse(SigmaByteReader) [same]
 data/shared/src/main/scala/sigma/serialization/DataSerializer.scala:42 DataSerializer.deserialize(SType, CoreByteReader) -> ErgoHeader.sigmaSerializer.parse(SigmaByteReader) [same]
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> AppendSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ApplySerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> AtLeastSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> AutolykosSolution.sigmaSerializerV1.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> AutolykosSolution.sigmaSerializerV2.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> BlockValueSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> BoolToSigmaPropSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> BooleanTransformerSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ByIndexSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> CaseObjectSerialization.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ConcreteCollectionBooleanConstantSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ConcreteCollectionSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ConstantPlaceholderSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ConstantSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ContextExtension.serializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ContractTemplate.serializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> CreateAvlTreeSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> CreateProveDHTupleSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> CreateProveDlogSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> DerivationPathSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> DeserializeContextSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> DeserializeRegisterSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> DifficultySerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ErgoBox.sigmaSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ErgoBoxCandidate.serializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ErgoHeader.sigmaSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ErgoLikeTransactionSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ExtendedPublicKeySerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ExtendedSecretKeySerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ExtractRegisterAsSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> FilterSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> FoldSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> FuncValueSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> GetVarSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> HeaderWithoutPowSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> Input.serializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> LogicalNotSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> LogicalTransformerSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> MapCollectionSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> MethodCallSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ModQArithOpSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ModQSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> NumericCastSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> OneArgumentOperationSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> OptionGetOrElseSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> Parameter.serializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> PropertyCallSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ProverResult.serializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> QuadrupleSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ReducedErgoLikeTransactionSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> Relation2Serializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> RuleStatusSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> SelectFieldSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> SigmaPropBytesSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> SigmaPropIsProvenSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> SigmaTransformerSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> SigmaValidationSettingsSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> SimpleTransformerSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> SliceSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> SubstConstantsSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> TaggedVariableSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> TupleSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> TwoArgumentsSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ValDefSerializer.parse(SigmaByteReader) [new: new] (dispatch)
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ValUseSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> AppendSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ApplySerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> AtLeastSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> AutolykosSolution.sigmaSerializerV1.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> AutolykosSolution.sigmaSerializerV2.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> BlockValueSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> BoolToSigmaPropSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> BooleanTransformerSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ByIndexSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> CaseObjectSerialization.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ConcreteCollectionBooleanConstantSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ConcreteCollectionSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ConstantPlaceholderSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ConstantSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ContextExtension.serializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ContractTemplate.serializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> CreateAvlTreeSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> CreateProveDHTupleSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> CreateProveDlogSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> DerivationPathSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> DeserializeContextSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> DeserializeRegisterSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> DifficultySerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ErgoBox.sigmaSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ErgoBoxCandidate.serializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ErgoHeader.sigmaSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ErgoLikeTransactionSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ExtendedPublicKeySerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ExtendedSecretKeySerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ExtractRegisterAsSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> FilterSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> FoldSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> FuncValueSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> GetVarSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> HeaderWithoutPowSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> Input.serializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> LogicalNotSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> LogicalTransformerSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> MapCollectionSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> MethodCallSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ModQArithOpSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ModQSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> NumericCastSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> OneArgumentOperationSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> OptionGetOrElseSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> Parameter.serializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> PropertyCallSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ProverResult.serializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> QuadrupleSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ReducedErgoLikeTransactionSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> Relation2Serializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> RuleStatusSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> SelectFieldSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> SigmaPropBytesSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> SigmaPropIsProvenSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> SigmaTransformerSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> SigmaValidationSettingsSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> SimpleTransformerSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> SliceSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> SubstConstantsSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> TaggedVariableSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> TupleSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> TwoArgumentsSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ValDefSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ValUseSerializer.parse(SigmaByteReader) [new: new] (dispatch)
 data/shared/src/main/scala/sigma/serialization/ValueSerializer.scala:407 ValueSerializer.deserialize(SigmaByteReader) -> AppendSerializer.parse(SigmaByteReader) [same] (dispatch)
 data/shared/src/main/scala/sigma/serialization/ValueSerializer.scala:407 ValueSerializer.deserialize(SigmaByteReader) -> ApplySerializer.parse(SigmaByteReader) [same] (dispatch)
 data/shared/src/main/scala/sigma/serialization/ValueSerializer.scala:407 ValueSerializer.deserialize(SigmaByteReader) -> AtLeastSerializer.parse(SigmaByteReader) [same] (dispatch)
@@ -158,7 +158,7 @@ interpreter/shared/src/main/scala/sigmastate/SigSerializer.scala:230 SigSerializ
 interpreter/shared/src/main/scala/sigmastate/SigSerializer.scala:237 SigSerializer.parseAndComputeChallenges(SigmaBoolean, SigmaByteReader, Coll, CErgoTreeEvaluator) -> SigSerializer.parseAndComputeChallenges(SigmaBoolean, SigmaByteReader, Coll, CErgoTreeEvaluator) [same]
 interpreter/shared/src/main/scala/sigmastate/SigSerializer.scala:249 SigSerializer.parseAndComputeChallenges(SigmaBoolean, SigmaByteReader, Coll, CErgoTreeEvaluator) -> SigSerializer.parseAndComputeChallenges.lambda6(SigSerializer, SigmaByteReader, int, CTHRESHOLD, Coll) [same]
 interpreter/shared/src/main/scala/sigmastate/SigSerializer.scala:260 SigSerializer.parseAndComputeChallenges(SigmaBoolean, SigmaByteReader, Coll, CErgoTreeEvaluator) -> SigSerializer.parseAndComputeChallenges(SigmaBoolean, SigmaByteReader, Coll, CErgoTreeEvaluator) [same]
-interpreter/shared/src/main/scala/sigmastate/interpreter/Interpreter.scala:467 Interpreter.verifySignature(SigmaBoolean, byte[], byte[], CErgoTreeEvaluator) -> SigSerializer.parseAndComputeChallenges(SigmaBoolean, byte[], CErgoTreeEvaluator) [bytes]
+interpreter/shared/src/main/scala/sigmastate/interpreter/Interpreter.scala:469 Interpreter.verifySignature(SigmaBoolean, byte[], byte[], CErgoTreeEvaluator) -> SigSerializer.parseAndComputeChallenges(SigmaBoolean, byte[], CErgoTreeEvaluator) [bytes]
 interpreter/shared/src/main/scala/sigmastate/interpreter/ProverUtils.scala:104 ProverUtils.bagForMultisig(SigmaBoolean, byte[], Seq, Seq) -> SigSerializer.parseAndComputeChallenges(SigmaBoolean, byte[], CErgoTreeEvaluator) [bytes]
 sdk/shared/src/main/scala/org/ergoplatform/sdk/AppkitProvingInterpreter.scala:318 ReducedErgoLikeTransactionSerializer.parse(SigmaByteReader) -> ErgoLikeTransactionSerializer.parse(SigmaByteReader) [new: new]
 sdk/shared/src/main/scala/org/ergoplatform/sdk/AppkitProvingInterpreter.scala:325 ReducedErgoLikeTransactionSerializer.parse(SigmaByteReader) -> SigmaBoolean.serializer.parse(CoreByteReader) [same]

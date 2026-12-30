@@ -11,7 +11,7 @@
 
 val sigmaVersion = sys.props.get("hexless.sigma")
   .orElse(sys.env.get("HEXLESS_SIGMA_VERSION"))
-  .getOrElse("6.0.7")
+  .getOrElse("6.0.10")
 
 ThisBuild / scalaVersion := "2.12.20"
 ThisBuild / organization := "io.github.mwaddip"

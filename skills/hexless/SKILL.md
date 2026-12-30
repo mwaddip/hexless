@@ -6,7 +6,7 @@ description: Build and read Ergo byte strings with the reference implementation 
 # hexless
 
 Small command-line tools for Ergo's byte strings. Every byte they print comes from the reference
-implementation's own objects and serializers (sigma-state 6.0.7); hexless never assembles bytes
+implementation's own objects and serializers (sigma-state 6.0.10); hexless never assembles bytes
 itself, takes no private key and makes no network call. Never write, count or decode Ergo hex by
 hand: VLQ and ZigZag make every offset depend on every earlier number.
 
@@ -24,7 +24,7 @@ examples below, `$ ` is the prompt and the lines after a command are what it pri
   matching read command prints) after the first line.
 - **Exit codes:** 0 success; 1 the reference rejects the input or a value fails (an error on
   stderr); 2 a bad command line (usage on stderr).
-- **Text as `Coll[Byte]`:** the 6.0.7 compiler has no UTF-8 conversion. Write the text's Base64 into
+- **Text as `Coll[Byte]`:** the 6.0.10 compiler has no UTF-8 conversion. Write the text's Base64 into
   `fromBase64("...")`:
 
 ```
@@ -326,7 +326,7 @@ matching tag>`).
 
 ```
 $ hexless map callers 'ValDefSerializer'
-data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:82 SigmaSerializer.fromBytes(byte[]) -> ValDefSerializer.parse(SigmaByteReader) [new: new] (dispatch)
+data/shared/src/main/scala/sigma/serialization/SigmaSerializer.scala:97 SigmaSerializer.fromBytes(byte[]) -> ValDefSerializer.parse(SigmaByteReader) [new: new] (dispatch)
 data/shared/src/main/scala/sigma/serialization/ValueSerializer.scala:407 ValueSerializer.deserialize(SigmaByteReader) -> ValDefSerializer.parse(SigmaByteReader) [same] (dispatch)
 $ hexless map state valDefTypeStore
 ```

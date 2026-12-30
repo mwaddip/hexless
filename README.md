@@ -45,7 +45,7 @@ $ hexless value 'Coll(1, 2, 3)'
 $ hexless box --value 1000000 --tree 0008d3 --r4 "$(hexless value 'Coll(1, 2, 3)')"
 ```
 
-The 6.0.7 compiler has no UTF-8 text conversion. Text as a `Coll[Byte]` goes through Base64:
+The 6.0.10 compiler has no UTF-8 text conversion. Text as a `Coll[Byte]` goes through Base64:
 
 ```
 $ hexless value "fromBase64(\"$(printf '%s' hello | base64)\")"
@@ -82,7 +82,7 @@ use, then `native/build.sh` writes `native/out/hexless` (see the scripts' header
 `bin/hexless-map-build <sigma-state checkout at the matching tag>`. hexless looks for it in
 `$HEXLESS_MAP`, then `<binary dir>/../share/hexless/map`, then `jvm/target/map`.
 
-hexless is built against sigma-state 6.0.7. To build against a local checkout instead (nothing is
+hexless is built against sigma-state 6.0.10. To build against a local checkout instead (nothing is
 downloaded for sigma-state), set `HEXLESS_SIGMA_SRC`:
 
 ```

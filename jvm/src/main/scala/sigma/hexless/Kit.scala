@@ -54,7 +54,7 @@ object Kit {
   def rawTree(header: Int, constants: Seq[Constant[SType]], root: SValue): ErgoTree =
     new ErgoTree(HeaderType @@ header.toByte, constants.toIndexedSeq, Right(root.asInstanceOf[SigmaPropValue]))
 
-  /** Compiles ErgoScript with sigma-state 6.0.7's own compiler (mainnet prefix), then wraps the result as `tree`
+  /** Compiles ErgoScript with sigma-state 6.0.10's own compiler (mainnet prefix), then wraps the result as `tree`
     * does. The script must have type SigmaProp. `env` binds names used in the script to constants. */
   def compile(script: String, version: Int = 3, segregate: Boolean = false, env: Map[String, Any] = Map()): ErgoTree = {
     val activated = VersionContext.current.activatedVersion

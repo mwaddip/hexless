@@ -32,7 +32,7 @@ same pull request.
 
 ## Values and evaluation
 
-- `value` has no direct way from UTF-8 text to bytes (the 6.0.7 compiler has none): go through
+- `value` has no direct way from UTF-8 text to bytes (the 6.0.10 compiler has none): go through
   `fromBase64`.
 - `eval --tx` always runs with empty `CONTEXT.headers`; taking headers as input is not supported yet.
 - `eval` builds `Eval.proposition(tree)` twice per run.

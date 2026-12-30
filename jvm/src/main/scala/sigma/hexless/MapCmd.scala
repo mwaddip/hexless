@@ -23,7 +23,7 @@ object MapCmd extends Main.Command {
       |       hexless map reach FROM [--text]
       |       hexless map callers NAME [--text]
       |       hexless map state LABEL [--text]
-      |  Asks the reader-flow map (sigma-state 6.0.7 by default) which methods run on the
+      |  Asks the reader-flow map (sigma-state 6.0.10 by default) which methods run on the
       |  same SigmaByteReader, and so share its state. FROM/TO/NAME/VIA/LABEL are regex
       |  (case-sensitive) matched against names such as ErgoBox.sigmaSerializer.parse(SigmaByteReader)
       |  and against raw JVM ids.
